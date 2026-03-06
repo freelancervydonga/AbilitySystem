@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1145b5ecafc2741ac9c2561d35a5f3ec, type: 3}
+  m_Name: TestAttribute
+  m_EditorClassIdentifier: com.rpg4online.attributes::com.rpg4online.attributes.AttributeSet
+  _attributes:
+  - BaseValue: 1
+    CurrentValue: 0
+  - BaseValue: 1
+    CurrentValue: 0
+  - BaseValue: 2
+    CurrentValue: 0
+  - BaseValue: 0
+    CurrentValue: 0
+  - BaseValue: 9
+    CurrentValue: 100
+  - BaseValue: 0
+    CurrentValue: 0
+  - BaseValue: 3
+    CurrentValue: 0
+  - BaseValue: 5
+    CurrentValue: 0
+  - BaseValue: 50
+    CurrentValue: 0

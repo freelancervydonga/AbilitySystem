@@ -1,0 +1,11 @@
+{
+    "name": "com.rpg4online.attributes",
+    "version": "0.0.1",
+    "displayName": "com.rpg4online.attributes",
+    "description": "com.rpg4online.attributes",
+    "unity": "6000.0",
+    "keywords": [
+        "tools"
+    ],
+    "type": "template"
+}

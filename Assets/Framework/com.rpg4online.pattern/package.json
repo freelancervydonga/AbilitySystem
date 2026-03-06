@@ -1,0 +1,11 @@
+{
+    "name": "com.rpg4online.pool",
+    "version": "0.0.1",
+    "displayName": "com.rpg4online.pool",
+    "description": "com.rpg4online.pool",
+    "unity": "6000.0",
+    "keywords": [
+        "tools"
+    ],
+    "type": "template"
+}

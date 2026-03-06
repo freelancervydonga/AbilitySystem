@@ -1,0 +1,16 @@
+{
+    "name": "com.rpg4online.pattern.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.rpg4online.pool"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

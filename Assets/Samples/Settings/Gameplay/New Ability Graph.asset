@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370c7e1cd36394b288aee34e1062a6f3, type: 3}
+  m_Name: New Ability Graph
+  m_EditorClassIdentifier: com.rpg4online.abilities.Editor::com.rpg4online.abilities.tools.AbilityGraph
+  nodes:
+  - rid: 8164293964136185919
+  - rid: 8164293964136185920
+  - rid: 8164293964136185921
+  edges:
+  - outputNodeId: 81454791-d397-4220-886f-00e7f1d9f210
+    outputPortId: out
+    inputNodeId: 7845f555-d8cc-4b61-b744-7c1c24c84dc4
+    inputPortId: in
+  - outputNodeId: 7845f555-d8cc-4b61-b744-7c1c24c84dc4
+    outputPortId: true
+    inputNodeId: e25841f9-2f46-4867-afe9-abcc7ce76bcb
+    inputPortId: in
+  references:
+    version: 2
+    RefIds:
+    - rid: 8164293964136185919
+      type: {class: StartNode, ns: com.rpg4online.abilities.tools, asm: com.rpg4online.abilities.Editor}
+      data:
+        nodeId: 81454791-d397-4220-886f-00e7f1d9f210
+        typeName: Start
+        position: {x: 44.5, y: 166.5}
+        nextNodeIds:
+        - 7845f555-d8cc-4b61-b744-7c1c24c84dc4
+    - rid: 8164293964136185920
+      type: {class: ConditionNode, ns: com.rpg4online.abilities.tools, asm: com.rpg4online.abilities.Editor}
+      data:
+        nodeId: 7845f555-d8cc-4b61-b744-7c1c24c84dc4
+        typeName: Condition
+        position: {x: 181, y: 166.5}
+        nextNodeIds:
+        - e25841f9-2f46-4867-afe9-abcc7ce76bcb
+        conditionType: 2
+        threshold: 50
+    - rid: 8164293964136185921
+      type: {class: BranchNode, ns: com.rpg4online.abilities.tools, asm: com.rpg4online.abilities.Editor}
+      data:
+        nodeId: e25841f9-2f46-4867-afe9-abcc7ce76bcb
+        typeName: Branch
+        position: {x: 492, y: 175.5}
+        nextNodeIds: []

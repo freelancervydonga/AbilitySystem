@@ -1,0 +1,17 @@
+{
+    "name": "com.rpg4online.abilities",
+    "rootNamespace": "",
+    "references": [
+        "com.rpg4online.attributes",
+        "com.rpg4online.pattern"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

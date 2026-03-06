@@ -1,0 +1,11 @@
+{
+    "name": "com.rpg4online.abilities",
+    "version": "0.0.1",
+    "displayName": "com.rpg4online.abilities",
+    "description": "com.rpg4online.abilities",
+    "unity": "6000.0",
+    "keywords": [
+        "tools"
+    ],
+    "type": "template"
+}

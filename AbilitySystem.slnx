@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Project Path="com.rpg4online.pattern.csproj" />
+  <Project Path="com.rpg4online.effects.csproj" />
+  <Project Path="com.rpg4online.abilities.Tests.csproj" />
+  <Project Path="com.rpg4online.attributes.csproj" />
+  <Project Path="com.rpg4online.effects.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="com.rpg4online.attributes.Editor.csproj" />
+  <Project Path="com.rpg4online.abilities.Editor.csproj" />
+  <Project Path="com.rpg4online.pattern.Tests.csproj" />
+  <Project Path="com.rpg4online.abilities.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+{
+    "name": "com.rpg4online.abilities.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.rpg4online.abilities"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "com.rpg4online.effects.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.rpg4online.effects"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
